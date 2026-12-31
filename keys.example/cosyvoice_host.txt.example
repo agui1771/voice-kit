@@ -1,0 +1,3 @@
+# CosyVoice v3.5 的 WebSocket 主机名，形如：
+# ws-xxxxxxxxxxxxxxxx. cn-beijing.maas.aliyuncs.com（去掉空格）
+ws-your-instance.cn-beijing.maas.aliyuncs.com

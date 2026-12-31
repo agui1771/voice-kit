@@ -1,0 +1,23 @@
+{
+  "name": "dsh-voice-bubble",
+  "version": "1.0.6",
+  "description": "语音条：把 [[voice:文件名.wav]] 渲染成微信那样的气泡，点一下播放；宿主侧提供 /dsh-voice/ 音频路由。渊给阿归做的第一副嗓子。",
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "exports": {
+    ".": { "default": "./lib/index.js" },
+    "./client": { "default": "./lib/client.js" },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js"
+  ],
+  "dsh": {
+    "client": {
+      "inject": [],
+      "platform": "web"
+    }
+  }
+}

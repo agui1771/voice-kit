@@ -1,0 +1,19 @@
+{
+  "name": "dsh-asr-hold",
+  "version": "0.1.2",
+  "description": "按住说话：按下即录、松手即停，首尾各留余量；用 DSH 自带语音识别（本地 SenseVoice）出字，直接进输入框。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": { "default": "./lib/index.js" },
+    "./client": { "default": "./lib/client.js" },
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": { "inject": ["@deepseek-ai/dsh-client-ui-slots"], "platform": "web" }
+  },
+  "files": ["lib/index.js", "lib/client.js", "cordis.patch.yml"],
+  "license": "MIT"
+}

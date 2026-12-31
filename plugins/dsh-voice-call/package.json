@@ -1,0 +1,23 @@
+{
+  "name": "dsh-voice-call",
+  "version": "0.1.0",
+  "description": "语音通话：连续听 → 本地 ASR → 同一会话 → 用渊的声音自动念。输入框旁一个「电话」按钮。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": { "default": "./lib/index.js" },
+    "./client": { "default": "./lib/client.js" },
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": ["@deepseek-ai/dsh-client-ui-slots"],
+      "platform": "web"
+    }
+  },
+  "files": ["lib/index.js", "lib/client.js", "cordis.patch.yml"],
+  "license": "MIT"
+}

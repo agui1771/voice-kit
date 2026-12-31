@@ -1,0 +1,10 @@
+{
+  "name": "dsh-voice-cosy",
+  "version": "0.1.0",
+  "description": "渊的 CosyVoice 音色（阿里 DashScope v3.5-flash）：本机 OpenAI 兼容 /audio/speech 桥，供语音朗读/通话使用。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": { ".": { "default": "./lib/index.js" }, "./package.json": "./package.json" },
+  "files": ["lib/index.js"],
+  "license": "MIT"
+}
